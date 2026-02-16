@@ -1,0 +1,2 @@
+# nurbek
+developer
