@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bog‘cha To‘lov • Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#" onclick="App.route('home')">
+        <div class="logo"></div><span>Bog‘cha To‘lov</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#" data-r="home" onclick="App.route('home')">🏠 Home</a>
+        <a href="#" data-r="children" onclick="App.route('children')">👧🧒 Bolalar</a>
+        <a href="#" data-r="pay" onclick="App.route('pay')">💳 To‘lov</a>
+        <a href="admin.html" title="Admin">🛡️ Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <div>
+          <h1>Bog‘cha to‘lovlari — tartibli va tez</h1>
+          <p>Bolalar ro‘yxati ko‘rinadi, kim to‘lov qilgan — status bilan chiqadi. To‘lov qilishda karta raqam va chek rasmini yuklaysiz.</p>
+        </div>
+        <div class="panel" style="background:rgba(17,26,51,.45);">
+          <div class="kpi-grid">
+            <div class="kpi"><b id="kpiChildren">0</b><span>Bolalar</span></div>
+            <div class="kpi"><b id="kpiPaid">0</b><span>To‘langanlar</span></div>
+            <div class="kpi"><b id="kpiDue">0</b><span>To‘lanmagan</span></div>
+            <div class="kpi"><b id="kpiMonth">—</b><span>Oy</span></div>
+          </div>
+          <div class="hr"></div>
+          <button class="btn primary" onclick="App.route('children')">Bolalar ro‘yxati</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" id="toolbar" style="display:none;">
+      <div class="search">
+        🔎 <input id="q" placeholder="Ism, ota-ona, guruh bo‘yicha qidiring..." oninput="App.renderChildren()" />
+      </div>
+      <div class="chips" id="chips"></div>
+    </section>
+
+    <section id="view"></section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

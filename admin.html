@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bog‘cha To‘lov • Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="logo"></div><span>Bog‘cha To‘lov • Admin</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">🏠 Sayt</a>
+        <a href="#" onclick="Admin.logout()" id="adminLogout" style="display:none;">🚪 Chiqish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="adminView"></section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
